@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071a38">
+  <meta name="description" content="ROYAL CONTAINERS Container Sales & Supplies. Browse shipping containers and contact us on WhatsApp.">
+  <title>ROYAL CONTAINERS | Container Sales & Supplies</title>
+  <style>
+    :root{--navy:#071a38;--navy2:#0c2b55;--yellow:#ffc928;--green:#0ca65a;--ink:#142238;--muted:#64748b;--paper:#f4f7fb}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper)}
+    a{color:inherit;text-decoration:none} button{font:inherit}
+    .topbar{background:#04132b;color:#e8eef8;font-size:13px;padding:9px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:var(--navy);color:white;position:sticky;top:0;z-index:20;box-shadow:0 5px 22px #00122b35}
+    .nav{max-width:1200px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:11px;min-width:205px}
+    .brand-mark{width:52px;height:42px;display:grid;place-items:center}
+    .brand-mark svg{width:52px;height:42px}
+    .brand-name{font-weight:900;font-size:25px;letter-spacing:.3px;line-height:1;color:white}
+    .brand-name span{color:var(--yellow)}
+    .brand-sub{font-size:10px;letter-spacing:1.1px;color:#d9e3f3;margin-top:5px;font-weight:700}
+    .navlinks{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:700}
+    .navlinks a:hover{color:var(--yellow)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:9px;padding:13px 18px;font-weight:800;cursor:pointer}
+    .nav-cta{background:var(--green);color:white;white-space:nowrap}
+    .nav-cta:hover,.whatsapp:hover{background:#07884a}
+    .menu-btn{display:none;background:transparent;color:white;border:1px solid #52647d;border-radius:8px;padding:8px 11px;font-size:20px}
+    .hero{background:linear-gradient(90deg,rgba(4,19,43,.97) 0%,rgba(4,19,43,.88) 42%,rgba(4,19,43,.24) 100%),url('assets/container-03.jpg') center/cover no-repeat;color:white}
+    .hero-inner{max-width:1200px;margin:auto;padding:76px 22px 72px;min-height:420px;display:flex;align-items:center}
+    .hero-copy{max-width:590px}
+    .eyebrow{color:var(--yellow);font-weight:900;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+    h1{font-size:clamp(39px,6vw,66px);line-height:.99;margin:17px 0 15px;font-weight:900;letter-spacing:-1.7px}
+    h1 span{color:var(--yellow)}
+    .hero p{font-size:18px;line-height:1.6;color:#e5edf8;max-width:510px;margin:0 0 24px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn-primary{background:var(--yellow);color:#081a35}
+    .btn-outline{border:1px solid #d6e1ef;color:white;background:#ffffff10}
+    .btn-primary:hover{background:#ffdb62}
+    .trustbar{background:#0b2a52;color:white}
+    .trust-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);padding:18px 22px;gap:12px}
+    .trust-item{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:14px;text-align:center}
+    .trust-icon{color:var(--yellow);font-size:22px}
+    section{scroll-margin-top:90px}
+    .section{max-width:1200px;margin:auto;padding:64px 22px}
+    .section-head{text-align:center;margin-bottom:28px}
+    .section-kicker{font-size:12px;letter-spacing:2px;color:#b27c00;font-weight:900;text-transform:uppercase}
+    h2{font-size:clamp(27px,4vw,39px);color:var(--navy);margin:9px 0}
+    .section-head p{color:var(--muted);margin:0;line-height:1.6}
+    .products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .product{background:white;border:1px solid #e3eaf3;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px #0a234010;transition:transform .2s,box-shadow .2s}
+    .product:hover{transform:translateY(-4px);box-shadow:0 15px 30px #0a23401c}
+    .product-photo{height:220px;background:#dbe4ee;overflow:hidden;position:relative}
+    .product-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+    .product:hover .product-photo img{transform:scale(1.04)}
+    .photo-tag{position:absolute;top:12px;left:12px;background:var(--yellow);color:#17233a;font-size:11px;font-weight:900;padding:7px 10px;border-radius:5px}
+    .product-info{padding:17px}
+    .product-info h3{margin:0 0 7px;color:var(--navy);font-size:18px}
+    .product-info p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+    .price{font-weight:900;color:#0b8650;font-size:17px;margin:13px 0}
+    .product-actions{display:flex;gap:9px}
+    .small-btn{flex:1;padding:11px 10px;border-radius:7px;border:0;font-weight:800;font-size:13px;cursor:pointer}
+    .view-btn{background:#edf2f8;color:var(--navy)}
+    .order-btn{background:var(--green);color:white}
+    .view-btn:hover{background:#dce6f2}.order-btn:hover{background:#087f46}
+    .about-wrap{background:white}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+    .about-image{height:330px;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px #102b4b20}
+    .about-image img{width:100%;height:100%;object-fit:cover}
+    .about-copy h2{text-align:left}
+    .about-copy p{color:var(--muted);line-height:1.75}
+    .ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+    .tick{font-size:14px;font-weight:800;color:var(--navy)}.tick b{color:#0c9a58;margin-right:7px}
+    .contact{background:linear-gradient(120deg,#071a38,#103968);color:white}
+    .contact-inner{max-width:1000px;margin:auto;padding:54px 22px;text-align:center}
+    .contact h2{color:white}.contact p{color:#d5e0ef;line-height:1.6}
+    .whatsapp{background:var(--green);color:white;margin-top:13px}
+    footer{background:#04132b;color:#c4d0e0;padding:27px 22px;text-align:center;font-size:13px}
+    footer strong{color:white}
+    .float-wa{position:fixed;right:18px;bottom:18px;z-index:30;background:var(--green);color:white;border-radius:50px;padding:14px 18px;font-weight:900;box-shadow:0 8px 25px #001b2d45}
+    .modal{display:none;position:fixed;inset:0;background:#031126c9;z-index:50;padding:18px;align-items:center;justify-content:center}
+    .modal.open{display:flex}
+    .modal-card{background:white;border-radius:15px;max-width:700px;width:100%;max-height:90vh;overflow:auto;position:relative}
+    .modal-card img{width:100%;height:320px;object-fit:cover;display:block}
+    .modal-body{padding:20px}.modal-body h3{margin:0 0 8px;color:var(--navy)}
+    .modal-body p{color:var(--muted);line-height:1.6}.size-label{display:block;font-weight:800;color:var(--navy);margin:16px 0 7px}.size-select{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;font:inherit;color:var(--ink)}.size-help{font-size:12px;color:var(--muted);margin:7px 0 14px}.modal-body .whatsapp{width:100%}
+    .close{position:absolute;right:12px;top:12px;border:0;border-radius:50%;width:38px;height:38px;background:white;font-size:23px;cursor:pointer}
+    @media(max-width:900px){.navlinks{gap:14px}.navlinks a{font-size:13px}.products{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-inner{min-height:390px}}
+    @media(max-width:650px){
+      .topbar{justify-content:center;text-align:center;font-size:12px}
+      .nav{padding:11px 15px}.brand{min-width:0}.brand-mark{width:42px}.brand-mark svg{width:42px}.brand-name{font-size:21px}.brand-sub{font-size:8px}
+      .menu-btn{display:block}.nav-cta{display:none}
+      .navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:#071a38;padding:15px 22px 20px;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid #29415f}
+      .navlinks.show{display:flex}.navlinks a{padding:13px 4px;border-bottom:1px solid #233b5a;font-size:14px}
+      .hero{background:linear-gradient(90deg,rgba(4,19,43,.94),rgba(4,19,43,.70)),url('assets/container-03.jpg') center/cover}
+      .hero-inner{padding:55px 19px;min-height:420px}.hero p{font-size:16px}
+      .trust-inner{grid-template-columns:repeat(2,1fr);padding:17px 10px;gap:18px}.trust-item{font-size:12px}
+      .section{padding:48px 15px}.products{grid-template-columns:1fr;gap:16px}
+      .product-photo{height:235px}.product-info{padding:16px}
+      .about-grid{grid-template-columns:1fr;gap:25px}.about-image{height:240px}
+      .ticks{grid-template-columns:1fr 1fr;gap:12px}.float-wa{right:12px;bottom:12px;padding:12px 15px;font-size:13px}
+      .modal-card img{height:230px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar"><span>ROYAL CONTAINERS • CONTAINER SALES &amp; SUPPLIES</span><span>Serving customers across Kenya</span></div>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#home" aria-label="ROYAL CONTAINERS home">
+        <div class="brand-mark">
+          <svg viewBox="0 0 100 76" role="img" aria-label="Container logo"><path d="M7 24 50 3l43 21v42H7z" fill="none" stroke="#ffc928" stroke-width="5"/><path d="M18 26v35M31 19v42M44 13v48M57 13v48M70 19v42M83 26v35" stroke="#fff" stroke-width="4"/><path d="M7 67h86" stroke="#ffc928" stroke-width="6"/></svg>
+        </div>
+        <div><div class="brand-name">ROYAL <span>CONTAINERS</span></div><div class="brand-sub">CONTAINER SALES &amp; SUPPLIES</div></div>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <div class="navlinks" id="navlinks">
+        <a href="#home">Home</a><a href="#containers">Our Containers</a><a href="#about">About Us</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="https://wa.me/254103993715" target="_blank" rel="noopener">☏ WhatsApp: 0103993715</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner"><div class="hero-copy">
+        <div class="eyebrow">Reliable container solutions in Kenya</div>
+        <h1>ROYAL <span>CONTAINERS</span><br>SHIPPING CONTAINERS</h1>
+        <p>Explore our container selection and contact our team directly for availability, pricing and delivery information.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#containers">Explore Containers →</a><a class="btn btn-outline" href="https://wa.me/254103993715" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+      </div></div>
+    </section>
+
+    <div class="trustbar"><div class="trust-inner">
+      <div class="trust-item"><span class="trust-icon">◆</span> Container Selection</div>
+      <div class="trust-item"><span class="trust-icon">✓</span> Direct Enquiries</div>
+      <div class="trust-item"><span class="trust-icon">▣</span> Kenya Customers</div>
+      <div class="trust-item"><span class="trust-icon">☎</span> WhatsApp Support</div>
+    </div></div>
+
+    <section class="section" id="containers">
+      <div class="section-head"><div class="section-kicker">Browse our collection</div><h2>Our Available Containers</h2><p>Explore 10 container photos. Open details, choose 10ft, 20ft or 40ft, then enquire on WhatsApp.</p></div>
+      <div class="products" id="products"></div>
+    </section>
+
+    <div class="about-wrap"><section class="section about-grid" id="about">
+      <div class="about-image"><img src="assets/container-02.jpg" alt="Shipping container from ROYAL CONTAINERS collection" loading="lazy"></div>
+      <div class="about-copy"><div class="section-kicker">About ROYAL CONTAINERS</div><h2>The Right Container for Your Next Move.</h2>
+        <p>ROYAL CONTAINERS is a container sales and supplies project built to make it easy for customers to view container options and enquire directly. Browse the photos, select 10ft, 20ft or 40ft, and speak with us on WhatsApp.</p>
+        <div class="ticks"><div class="tick"><b>✓</b> Clear product photos</div><div class="tick"><b>✓</b> Direct contact</div><div class="tick"><b>✓</b> Price enquiries</div><div class="tick"><b>✓</b> Kenya-focused service</div></div>
+      </div>
+    </section></div>
+
+    <section class="contact" id="contact"><div class="contact-inner">
+      <div class="section-kicker">Talk to ROYAL CONTAINERS</div><h2>Looking for a Shipping Container?</h2>
+      <p>Message us on WhatsApp to ask about container sizes, condition, current price and delivery.</p>
+      <a class="btn whatsapp" href="https://wa.me/254103993715?text=Hello%20KEN%20TANK%2C%20I%20am%20interested%20in%20your%20shipping%20containers." target="_blank" rel="noopener">WhatsApp 0103993715 ↗</a>
+    </div></section>
+  </main>
+  <footer><strong>ROYAL CONTAINERS</strong> • Shipping Container Sales<br><br>© <span id="year"></span> ROYAL CONTAINERS. All rights reserved.</footer>
+  <a class="float-wa" href="https://wa.me/254103993715" target="_blank" rel="noopener">WhatsApp Us</a>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Container details">
+    <div class="modal-card">
+      <button class="close" id="closeModal" aria-label="Close">×</button>
+      <img id="modalImg" src="" alt="Shipping container">
+      <div class="modal-body">
+        <h3 id="modalTitle"></h3>
+        <p>Choose the container size you need. We will confirm the current price, condition, stock and delivery cost with you on WhatsApp.</p>
+        <label class="size-label" for="containerSize">Select container size</label>
+        <select class="size-select" id="containerSize">
+          <option value="10ft">10ft — approximately 3.05m long</option>
+          <option value="20ft" selected>20ft — approximately 6.06m long</option>
+          <option value="40ft">40ft — approximately 12.19m long</option>
+        </select>
+        <div class="size-help">Standard external dimensions. Height and exact measurements can vary by container type.</div>
+        <a class="btn whatsapp" id="modalOrder" href="#" target="_blank" rel="noopener">Continue to WhatsApp ↗</a>
+      </div>
+    </div>
+  </div>
+  <script>
+    const waNumber = "254103993715";
+    const products = [
+      ["Container 01","assets/container-01.jpg"],["Container 02","assets/container-02.jpg"],
+      ["Container 03","assets/container-03.jpg"],["Container 04","assets/container-04.jpg"],
+      ["Container 05","assets/container-05.jpg"],["Container 06","assets/container-06.jpg"],
+      ["Container 07","assets/container-07.jpg"],["Container 08","assets/container-08.jpg"],
+      ["Container 09","assets/container-09.jpg"],["Container 10","assets/container-10.jpg"]
+    ];
+    const grid=document.getElementById("products");
+    products.forEach((p,i)=>{
+      const card=document.createElement("article");card.className="product";
+      card.innerHTML=`<div class="product-photo"><img src="${p[1]}" alt="${p[0]}" loading="lazy"><span class="photo-tag">ROYAL CONTAINERS</span></div>
+        <div class="product-info"><h3>${p[0]}</h3><p>Shipping container • Choose 10ft, 20ft or 40ft.</p><div class="price">Price on enquiry</div>
+        <div class="product-actions"><button class="small-btn view-btn" data-index="${i}">View details / Buy</button></div></div>`;
+      grid.appendChild(card);
+    });
+    const modal=document.getElementById("modal");
+    const sizeSelect=document.getElementById("containerSize");
+    const orderLink=document.getElementById("modalOrder");
+    let selectedProduct=products[0];
+
+    function updateWhatsAppLink(){
+      const size=sizeSelect.value;
+      const message=`Hello ROYAL CONTAINERS, I am interested in ${selectedProduct[0]} in ${size} size. Please confirm the price, condition, availability and delivery cost.`;
+      orderLink.href="https://wa.me/"+waNumber+"?text="+encodeURIComponent(message);
+    }
+    function openModal(i){
+      selectedProduct=products[i];
+      document.getElementById("modalImg").src=selectedProduct[1];
+      document.getElementById("modalTitle").textContent=selectedProduct[0]+" — Container Details";
+      sizeSelect.value="20ft";
+      updateWhatsAppLink();
+      modal.classList.add("open");
+    }
+    sizeSelect.addEventListener("change",updateWhatsAppLink);
+    grid.addEventListener("click",e=>{const b=e.target.closest("[data-index]");if(b)openModal(Number(b.dataset.index));});
+    document.getElementById("closeModal").onclick=()=>modal.classList.remove("open");
+    modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove("open");});
+    document.addEventListener("keydown",e=>{if(e.key==="Escape")modal.classList.remove("open");});
+    document.getElementById("menuBtn").onclick=()=>document.getElementById("navlinks").classList.toggle("show");
+    document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("show")));
+    document.getElementById("year").textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
